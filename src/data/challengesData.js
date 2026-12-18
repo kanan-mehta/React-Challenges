@@ -1,6 +1,7 @@
 import Counter from "../challenges/rc01-counter/Counter";
 import ToDoList from "../challenges/rc02-to-do-list/ToDoList";
 import UncontrolledForm from "../challenges/rc03-uncontrolled-form/UncontrolledForm";
+import WikipediaSearch from "../challenges/rc04-wikipedia-search/WikipediaSearch";
 
 const challengesData = [
   {
@@ -66,6 +67,23 @@ const challengesData = [
       "Refactor each form input into a reusable Input component.",
     ],
     component: UncontrolledForm,
+  },
+  {
+    id: 4,
+    slug: "wikipediaSearch",
+    title: "Wikipedia Search",
+    concepts: ["Fetch API", "Async/Await", "State Management"],
+    description:
+      "Create a Wikipedia search app that fetches search results and displays them in a list.",
+    difficulty: "Intermediate",
+    requirements: [
+      "Implement a search input field.",
+      "Fetch Wikipedia search results based on the user's input.",
+      "Display the search results in a list.",
+      "Handle loading states while fetching results.",
+      "Display an error message if the fetch fails.",
+    ],
+    component: WikipediaSearch,
   },
 ];
 

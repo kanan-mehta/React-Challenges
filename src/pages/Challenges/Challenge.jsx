@@ -68,8 +68,10 @@ const Challenge = () => {
 
       <div className="challenge-page__content">
         <div className="challenge-page__info">
+          <h2 className="challenge-page__info-title">Information</h2>
+
           <div className="challenge-page__details">
-            <p>{challengeDetail.title}</p>
+            <h3>{challengeDetail.title}</h3>
             <p>{challengeDetail.description}</p>
             <ul className="challenge-page__concepts">
               {challengeDetail.concepts.map((concept) => (

@@ -8,16 +8,18 @@
 }
 
 .challenge-page__content {
-  display: flex;
-  align-items: flex-start;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: start;
   gap: 1.5rem;
 }
 
 .challenge-page__info {
-  flex: 0 0 40%;
+  min-width: 0;
+  width: 100%;
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
+  gap: 0.75rem;
 }
 
 .challenge-page__header {
@@ -72,18 +74,18 @@
 
 .challenge-page__details p {
   margin: 0;
-  color: var(--main-text);
+  color: var(--muted-text);
   line-height: 1.7;
 }
 
-.challenge-page__details p:first-child {
-  font-size: 1.2rem;
-  font-weight: 700;
+.challenge-page__details h3 {
+  margin: 0;
+  padding: 0;
   color: var(--element-header);
-}
-
-.challenge-page__details p:nth-child(2) {
-  color: var(--muted-text);
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
 }
 
 .challenge-page__concepts {
@@ -137,13 +139,16 @@
 }
 
 .challenge-page__solution-panel {
-  flex: 0 0 60%;
+  min-width: 0;
+  width: 100%;
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
 }
 
+.challenge-page__info-title,
 .challenge-page__solution-title {
+  min-height: 2.4rem;
   margin: 0;
   color: var(--main-text);
   font-size: clamp(1.7rem, 1.8vw, 2rem);
@@ -169,12 +174,11 @@
 
 @media screen and (max-width: 768px) {
   .challenge-page__content {
-    flex-direction: column;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .challenge-page__info,
   .challenge-page__solution-panel {
-    flex-basis: 100%;
     width: 100%;
   }
 }
